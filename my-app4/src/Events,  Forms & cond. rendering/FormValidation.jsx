@@ -237,7 +237,7 @@ function FormValidation() {
                 <input type="number" placeholder='Enter Mobile Number' value={mobile} onChange={(e) => setMobile(e.target.value)} />
                 <br />
 
-                <div style={{ display: "flex" }}>
+                <div className='radio-group' style={{ display: "flex" }}>
                     <label htmlFor="">Gender</label>
                     <div >
                         <input type="radio" name='gen' value={"Male"} onChange={(e) => setGen(e.target.value)} />Male
@@ -259,7 +259,7 @@ function FormValidation() {
                 </select>
                 <br />
 
-                <div style={{ display: "flex" }}>
+                <div className='checkbox-group' style={{ display: "flex" }}>
                     <label htmlFor="">Skills</label>
                     <div>
                         <input type="checkbox" value="HTML" onChange={handleSkills} />HTML

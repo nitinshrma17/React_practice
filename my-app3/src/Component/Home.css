@@ -1,0 +1,21 @@
+.sch {
+  width: 320px;
+  padding: 12px 18px;
+  border: 2px solid #ddd;
+  border-radius: 30px;
+  outline: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+  margin: 10px;
+}
+
+.sch:focus {
+  border-color: #007bff;
+  background: white;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+}
+
+.sch::placeholder {
+  color: #888;
+}
